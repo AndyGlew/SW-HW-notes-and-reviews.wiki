@@ -7,7 +7,7 @@ The link "[[..]]", written <code>[[..]]</code>,
 links to the base URL of the repo
 but is colored red, like a wiki link to a page that does not exist yet.
 
-[http:.. relative external link in Mediawiki]
+[https://github.com/AndyGlew/SW-HW-notes-and-reviews relative external link in Mediawiki]
 
 
 
