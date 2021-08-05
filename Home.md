@@ -27,8 +27,9 @@ relevant to such Personal Information Management software
 
 I was tempted to place notes about particular programs in the HFIM-BS repo+wiki.
 
-Indeed, I have created tags inside the HFIM-BS wiki, such as <nowiki>[[tag:#UXN]]</nowiki> and <nowiki>[[tag:#UXW]]</nowiki>
-for user experience notes and wishes respectively.
+Indeed, I have created tags inside the HFIM-BS wiki, such as `[[tag:#UXN]]` and `[[tag:#UXW]]`
+for user experience notes and wishes respectively, 
+drawn from experience and frustration with specific applications.
 
 But in general I want to keep the HFIM-BS repo+wiki fairly blue sky, about principles of design,
 not full of copious notes and complaints about existing software,
