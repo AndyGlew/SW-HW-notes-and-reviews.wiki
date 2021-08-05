@@ -9,11 +9,12 @@ For quite some time I was reluctant to create this repo+wiki.
 E.g. many of my comments and notes are or will be about things like
 * Particular wikis, such as this GitHub wiki, Twiki, ...
 * Email programs 
-** Clients such as Gmail or Thunderbird or Outlook or EMACS' Gnus
-** but also support stuff like isync/mbsync and MailDir
+    * Clients such as Gmail or Thunderbird or Outlook or EMACS' Gnus
+    * but also support stuff like isync/mbsync and MailDir
 * Google Drive and Docs
 * Notetaking software such as Microsoft OneNote or Evernote
 * Calendaring programs
+
 Many of the programs that I bitch and moan and think about improving
 are aspects of "Personal Information Management" (PIM), 
 or beyond a single user, human information management.
