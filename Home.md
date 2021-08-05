@@ -39,7 +39,13 @@ Short references to existing software via
 <nowiki>[[tag:#UXN]]</nowiki> and <nowiki>[[tag:#UXW]]</nowiki>
 are appropriate for HFIM-BS, But long dissections are not.
 
-Hence this repo+wiki, [[SW-HW-notes-and-reviews .]].
+Hence this repo+wiki, [SW-HW-notes-and-reviews](.).
+
+---
+
+SW and HW - Software and hardware - because while the initial content will mainly be software oriented,
+I have great interest in devices, wearables, etc., and will undoubtedly have notes and comments and reviews about these.
+Such "HW" is form factor, not so much the sort of computer architecture hardware in which I have made my career.
 
 ---
 
