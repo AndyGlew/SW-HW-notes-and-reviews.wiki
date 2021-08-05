@@ -23,7 +23,7 @@ or beyond a single user, human information management.
 Earlier I created the repo+wiki https://github.com/AndyGlew/HFIM-BS
 to collect my thoughts, and some of my tools,
 relevant to such Personal Information Management software
-\- naming it aspirationally as the goal "Human Friendly Information Management" (HFIM).
+-- naming it aspirationally as the goal "Human Friendly Information Management" (HFIM).
 
 I was tempted to place notes about particular programs in the HFIM-BS repo+wiki.
 
