@@ -14,12 +14,10 @@ E.g. many of my comments and notes are or will be about things like
 * Google Drive and Docs
 * Notetaking software such as Microsoft OneNote or Evernote
 * Calendaring programs
-
 Many of the programs that I bitch and moan and think about improving
 are aspects of "Personal Information Management" (PIM), 
 or beyond a single user, human information management.
-<br/>
-<br/>
+
 Earlier I created the repo+wiki https://github.com/AndyGlew/HFIM-BS
 to collect my thoughts, and some of my tools,
 relevant to such Personal Information Management software
