@@ -1,11 +1,13 @@
 Welcome to the SW-HW-notes-and-reviews wiki!
 
 For the moment, this wiki is the primary place where I and putting things, 
-not so much in the repo itself [[..]]  (<-- Interesting, <code>[[..]]</code> 
+not so much in the repo itself [[..]]
 
-[[..]] <code>[[..]]</code>
+The link "[[..]]", written <code>[[..]]</code>, 
+links to the base URL of the repo
+but is colored red, like a wiki link to a page that does not exist yet.
 
-[.. gg] <nowiki>[.. gg]</nowiki>
+[http:.. relative external link in Mediawiki]
 
 
 
