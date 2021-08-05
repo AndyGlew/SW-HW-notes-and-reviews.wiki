@@ -1,8 +1,9 @@
 Welcome to the SW-HW-notes-and-reviews wiki!
 
 For the moment, this wiki is the primary place where I and putting things, 
-not so much in the repo itself 
+not so much in the repo itself [[..]]
 
+---
 
 For quite some time I was reluctant to create this repo+wiki.
 E.g. many of my comments and notes are or will be about things like
