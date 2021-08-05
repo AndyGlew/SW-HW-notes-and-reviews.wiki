@@ -21,7 +21,7 @@ or beyond a single user, human information management.
 
 (aside/interjection: see [[wiki syntax and rendering problems]])
 
-Earlier I created the repo+wiki https://github.com/AndyGlew/HFIM-BS
+Earlier I created the repo+wiki https://github.com/AndyGlew/HFIM-BS/wiki
 to collect my thoughts, and some of my tools,
 relevant to such Personal Information Management software
 -- naming it aspirationally as the goal "Human Friendly Information Management" (HFIM).
